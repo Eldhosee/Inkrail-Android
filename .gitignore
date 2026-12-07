@@ -101,3 +101,7 @@ Desktop.ini
 
 # Gradle generated reports
 /android/build/
+
+# Development documentation
+CLAUDE.md
+DEVELOPMENT_ROADMAP.md
